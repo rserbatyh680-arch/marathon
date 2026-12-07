@@ -2099,7 +2099,7 @@
    "mtt": 15,
    "rooms": [
     0,
-    300,
+    0,
     1525,
     0,
     0,
@@ -2107,7 +2107,7 @@
    ],
    "off": 3735,
    "usdt": 0,
-   "withdraw": 1289,
+   "withdraw": 1589,
    "rakeback": 0,
    "deposit": 0,
    "buyins": 756,
