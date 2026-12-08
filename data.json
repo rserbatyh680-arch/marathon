@@ -2137,6 +2137,28 @@
    "wr": null,
    "ts": 1796676756547,
    "id": "smxdqyad7"
+  },
+  {
+   "date": "2026-12-08",
+   "mtt": 11,
+   "rooms": [
+    0,
+    0,
+    1518,
+    0,
+    0,
+    0
+   ],
+   "off": 3735,
+   "usdt": 0,
+   "withdraw": 0,
+   "rakeback": 0,
+   "deposit": 0,
+   "buyins": 291,
+   "hands": 0,
+   "wr": null,
+   "ts": 1796755391682,
+   "id": "smxf1rpin"
   }
  ]
 }
