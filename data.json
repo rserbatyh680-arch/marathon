@@ -2203,6 +2203,28 @@
    "wr": null,
    "ts": 1796940738992,
    "id": "smxi44cn2"
+  },
+  {
+   "date": "2026-12-11",
+   "mtt": 22,
+   "rooms": [
+    695,
+    0,
+    1596,
+    0,
+    0,
+    0
+   ],
+   "off": 1751,
+   "usdt": 0,
+   "withdraw": 0,
+   "rakeback": 0,
+   "deposit": 0,
+   "buyins": 437,
+   "hands": 0,
+   "wr": null,
+   "ts": 1797018208780,
+   "id": "smxje8skw"
   }
  ]
 }
