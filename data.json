@@ -2247,6 +2247,28 @@
    "wr": null,
    "ts": 1797106229935,
    "id": "smxkune80"
+  },
+  {
+   "date": "2026-12-14",
+   "mtt": 15,
+   "rooms": [
+    161,
+    0,
+    1281,
+    0,
+    0,
+    0
+   ],
+   "off": 1751,
+   "usdt": 0,
+   "withdraw": 0,
+   "rakeback": 0,
+   "deposit": 0,
+   "buyins": 462,
+   "hands": 0,
+   "wr": null,
+   "ts": 1797204861314,
+   "id": "smxmhdeor"
   }
  ]
 }
