@@ -2340,7 +2340,7 @@
    "date": "2026-12-18",
    "mtt": 24,
    "rooms": [
-    1364,
+    1200,
     0,
     1811,
     0,
@@ -2349,7 +2349,7 @@
    ],
    "off": 1012,
    "usdt": 0,
-   "withdraw": 0,
+   "withdraw": 164,
    "rakeback": 0,
    "deposit": 0,
    "buyins": 508,
