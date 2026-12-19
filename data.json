@@ -2335,6 +2335,28 @@
    "wr": null,
    "ts": 1797548625144,
    "id": "smxs61glb"
+  },
+  {
+   "date": "2026-12-18",
+   "mtt": 24,
+   "rooms": [
+    1364,
+    0,
+    1811,
+    0,
+    0,
+    0
+   ],
+   "off": 1012,
+   "usdt": 0,
+   "withdraw": 0,
+   "rakeback": 0,
+   "deposit": 0,
+   "buyins": 508,
+   "hands": 0,
+   "wr": null,
+   "ts": 1797651713012,
+   "id": "smxtvezn6"
   }
  ]
 }
