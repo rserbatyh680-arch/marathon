@@ -2404,7 +2404,7 @@
   },
   {
    "date": "2026-12-23",
-   "mtt": 26,
+   "mtt": 0,
    "rooms": [
     875,
     0,
@@ -2415,10 +2415,10 @@
    ],
    "off": 612,
    "usdt": 0,
-   "withdraw": 0,
+   "withdraw": 323,
    "rakeback": 0,
    "deposit": 0,
-   "buyins": 578.46,
+   "buyins": 0,
    "hands": 0,
    "wr": null,
    "ts": 1798060951156,
