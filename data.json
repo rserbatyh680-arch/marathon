@@ -2360,29 +2360,7 @@
   },
   {
    "date": "2026-12-20",
-   "mtt": 17,
-   "rooms": [
-    479,
-    0,
-    1811,
-    0,
-    0,
-    0
-   ],
-   "off": 1012,
-   "usdt": 500,
-   "withdraw": 0,
-   "rakeback": 0,
-   "deposit": 0,
-   "buyins": 484,
-   "hands": 0,
-   "wr": null,
-   "ts": 1797808025058,
-   "id": "smxwghaob"
-  },
-  {
-   "date": "2026-12-21",
-   "mtt": 1,
+   "mtt": 18,
    "rooms": [
     698,
     0,
@@ -2396,33 +2374,11 @@
    "withdraw": 400,
    "rakeback": 0,
    "deposit": 0,
-   "buyins": 0,
+   "buyins": 484,
    "hands": 0,
    "wr": null,
-   "ts": 1797884829305,
-   "id": "smxxq7h2j"
-  },
-  {
-   "date": "2026-12-23",
-   "mtt": 0,
-   "rooms": [
-    875,
-    0,
-    1811,
-    0,
-    0,
-    0
-   ],
-   "off": 612,
-   "usdt": 0,
-   "withdraw": 323,
-   "rakeback": 0,
-   "deposit": 0,
-   "buyins": 0,
-   "hands": 0,
-   "wr": null,
-   "ts": 1798060951156,
-   "id": "smy0n2d84"
+   "ts": 1797808025058,
+   "id": "smxwghaob"
   },
   {
    "date": "2026-12-23",
@@ -2437,7 +2393,7 @@
    ],
    "off": 612,
    "usdt": 0,
-   "withdraw": 0,
+   "withdraw": 323,
    "rakeback": 0,
    "deposit": 0,
    "buyins": 504,
